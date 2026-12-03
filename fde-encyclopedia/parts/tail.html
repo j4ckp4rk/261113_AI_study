@@ -1,0 +1,100 @@
+
+<section class="part" id="making" aria-labelledby="making-t">
+<div class="wrap">
+  <header class="part-head">
+    <div class="part-no">APPENDIX</div>
+    <h2 id="making-t">이 백과사전을 만든 과정</h2>
+    <p>이 문서는 AI 에이전트 여러 명이 역할을 나눠 함께 만들었어요. 한 명의 AI가 처음부터 끝까지 쓰는 대신, 조사·집필·검토를 나눠 맡는 '팀' 방식이에요.</p>
+  </header>
+
+  <article class="chapter" id="workflow">
+    <header>
+      <span class="ch-no">워크플로</span>
+      <h3>멀티 에이전트 작업 흐름</h3>
+      <p class="summary">총괄 1명, 조사 1명, 집필 3명, 검토 1명이 4단계로 일했어요.</p>
+    </header>
+
+    <figure class="fig">
+      <svg viewBox="0 0 760 330" role="img" aria-label="총괄 에이전트가 조사 에이전트에게 일을 맡기고, 조사 결과를 집필 에이전트 세 명이 나눠 쓰고, 검토 에이전트가 확인한 뒤 총괄이 하나로 합치는 흐름도">
+        <defs>
+          <marker id="wf-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" style="fill:var(--fg-3)"/>
+          </marker>
+        </defs>
+        <!-- Orchestrator band -->
+        <rect x="20" y="16" width="720" height="50" rx="12" style="fill:var(--accent-soft)"/>
+        <text x="380" y="47" text-anchor="middle" font-size="16" font-weight="700">총괄 에이전트 · 설계, 디자인 시스템, 지시, 조립, 배포</text>
+
+        <!-- Stage 1 -->
+        <rect x="20" y="110" width="150" height="96" rx="12" style="fill:var(--surface);stroke:var(--sep)"/>
+        <text x="95" y="140" text-anchor="middle" font-size="13" class="muted">1단계</text>
+        <text x="95" y="164" text-anchor="middle" font-size="16" font-weight="700">조사</text>
+        <text x="95" y="188" text-anchor="middle" font-size="13" class="muted">웹 검색 · 출처 확인</text>
+
+        <!-- Stage 2: three writers -->
+        <rect x="220" y="96" width="170" height="40" rx="10" style="fill:var(--surface);stroke:var(--sep)"/>
+        <text x="305" y="121" text-anchor="middle" font-size="14" font-weight="600">집필 1 · 개념</text>
+        <rect x="220" y="140" width="170" height="40" rx="10" style="fill:var(--surface);stroke:var(--sep)"/>
+        <text x="305" y="165" text-anchor="middle" font-size="14" font-weight="600">집필 2 · 역할</text>
+        <rect x="220" y="184" width="170" height="40" rx="10" style="fill:var(--surface);stroke:var(--sep)"/>
+        <text x="305" y="209" text-anchor="middle" font-size="14" font-weight="600">집필 3 · 커리어</text>
+        <text x="305" y="246" text-anchor="middle" font-size="13" class="muted">2단계 · 동시에 작업</text>
+
+        <!-- Stage 3 -->
+        <rect x="440" y="110" width="140" height="96" rx="12" style="fill:var(--surface);stroke:var(--sep)"/>
+        <text x="510" y="140" text-anchor="middle" font-size="13" class="muted">3단계</text>
+        <text x="510" y="164" text-anchor="middle" font-size="16" font-weight="700">검토</text>
+        <text x="510" y="188" text-anchor="middle" font-size="13" class="muted">사실 · 눈높이 · 코드</text>
+
+        <!-- Stage 4 -->
+        <rect x="620" y="110" width="120" height="96" rx="12" style="fill:var(--accent)"/>
+        <text x="680" y="140" text-anchor="middle" font-size="13" style="fill:#fff">4단계</text>
+        <text x="680" y="164" text-anchor="middle" font-size="16" font-weight="700" style="fill:#fff">조립·배포</text>
+        <text x="680" y="188" text-anchor="middle" font-size="13" style="fill:#fff">build.sh</text>
+
+        <!-- arrows -->
+        <line x1="170" y1="158" x2="216" y2="116" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="170" y1="158" x2="216" y2="160" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="170" y1="158" x2="216" y2="204" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="390" y1="116" x2="436" y2="156" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="390" y1="160" x2="436" y2="160" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="390" y1="204" x2="436" y2="164" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="580" y1="158" x2="616" y2="158" style="stroke:var(--fg-3)" stroke-width="1.5" marker-end="url(#wf-arrow)"/>
+        <line x1="95" y1="66" x2="95" y2="106" style="stroke:var(--accent)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"/>
+        <line x1="305" y1="66" x2="305" y2="92" style="stroke:var(--accent)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"/>
+        <line x1="510" y1="66" x2="510" y2="106" style="stroke:var(--accent)" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"/>
+
+        <!-- shared files -->
+        <rect x="20" y="272" width="720" height="44" rx="10" style="fill:var(--surface-2);stroke:var(--sep)" stroke-dasharray="4 4"/>
+        <text x="380" y="299" text-anchor="middle" font-size="14" class="muted">공유 파일 · facts.md(사실 목록) · spec.md(문체·HTML 규칙) · head.html(디자인 시스템)</text>
+      </svg>
+      <figcaption>점선 화살표는 총괄이 일을 맡기는 흐름이고, 실선 화살표는 결과물이 넘어가는 흐름이에요.</figcaption>
+    </figure>
+
+    <ol class="steps">
+      <li><b>0단계 · 총괄이 판을 깔아요</b><span>총괄 에이전트가 목차(3부 14장 + 용어 사전 · FAQ)를 정하고, 쿠퍼티노 스타일 디자인 시스템(head.html)과 문체·HTML 규칙(spec.md)을 먼저 만들었어요. 모두가 같은 규칙으로 쓰게 하려는 거예요.</span></li>
+      <li><b>1단계 · 조사 에이전트</b><span>웹을 검색해서 FDE의 기원, 2025~2026년 채용 붐, 실제 채용공고, 연봉, 한국 동향, 비판까지 모았어요. 모든 사실에 출처 주소를 붙이고, 확인이 안 된 내용은 [미확인]으로 따로 표시했어요.</span></li>
+      <li><b>2단계 · 집필 에이전트 3명이 동시에</b><span>1부(개념), 2부(역할), 3부(커리어)를 나눠 맡아 같은 시간에 썼어요. 숫자는 조사 결과(facts.md)에 있는 것만 쓰고, 가상의 사례에는 '가상 예시' 표시를 달았어요.</span></li>
+      <li><b>3단계 · 검토 에이전트</b><span>세 원고를 한꺼번에 읽으면서 중3이 이해할 수 있는지, 사실과 출처가 맞는지, 장끼리 내용이 겹치거나 말투가 다르지 않은지, HTML이 규칙을 지켰는지 확인하고 직접 고쳤어요.</span></li>
+      <li><b>4단계 · 총괄이 조립하고 배포해요</b><span>build.sh로 조각들을 하나의 페이지로 합치고, 화면을 한 번 확인한 뒤 게시했어요.</span></li>
+    </ol>
+
+    <div class="callout analogy">
+      <span class="label">비유로 이해하기</span>
+      <p>학교 신문부를 떠올려 보세요. 편집장(총괄)이 지면을 나누고, 취재 기자(조사)가 자료를 모으면, 기자 세 명(집필)이 기사를 쓰고, 교열 담당(검토)이 틀린 곳을 고친 다음, 편집장이 한 장의 신문으로 묶어 내는 것과 같아요.</p>
+    </div>
+
+    <div class="callout note">
+      <span class="label">알아두면 좋아요</span>
+      <p>이 방식 자체가 FDE가 현장에서 하는 일과 닮았어요. 큰 문제를 작게 나누고, 사람과 AI에게 일을 맡기고, 결과를 검토해서 실제로 쓸 수 있는 하나의 결과물로 만드는 거예요.</p>
+    </div>
+  </article>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>FDE 백과사전 · 2026년 12월 기준으로 정리했어요. 채용 시장과 연봉 숫자는 빠르게 바뀌니, 중요한 결정을 할 때는 각 출처의 최신 내용을 다시 확인해 주세요.</p>
+  </div>
+</footer>
