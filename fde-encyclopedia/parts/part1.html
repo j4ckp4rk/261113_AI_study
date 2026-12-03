@@ -1,0 +1,265 @@
+<section class="part" id="part-1" aria-labelledby="part-1-t">
+<div class="wrap">
+  <header class="part-head">
+    <div class="part-no">PART 1</div>
+    <h2 id="part-1-t">FDE란 무엇인가</h2>
+    <p>FDE가 어떤 사람인지, 왜 AI 시대에 갑자기 주목받게 되었는지 살펴봐요. 이름의 뜻부터 역사, 비슷한 직업과의 차이까지 차근차근 알아볼게요.</p>
+  </header>
+
+  <!-- ===================== 1장 ===================== -->
+  <article class="chapter" id="ch-1">
+    <header>
+      <span class="ch-no">1장</span>
+      <h3>한 문장으로 보는 FDE</h3>
+      <p class="summary">FDE는 고객 회사에 직접 들어가서, 그 회사에서 실제로 돌아가는 소프트웨어를 함께 만드는 엔지니어예요.</p>
+    </header>
+
+    <h4>FDE의 정의</h4>
+    <p>FDE는 Forward Deployed Engineer(포워드 디플로이드 엔지니어)의 줄임말이에요. 우리말 기사에서는 "현장 배치 엔지니어"나 "전방 배치 엔지니어"라고도 불러요. 고객 회사 안으로 들어가서, 그 회사의 실제 환경에 맞는 소프트웨어를 함께 설계하고 만들고 설치하는 엔지니어를 말해요. <span class="src">(출처: <a href="https://www.designgurus.io/answers/detail/forward-deployed-engineer-vs-solutions-architect-vs-software-engineer-what-is-the-difference">DesignGurus</a>)</span></p>
+    <p>여기서 엔지니어는 코드를 짜서 프로그램을 만드는 개발자를 뜻해요. FDE는 말로 조언만 하는 사람이 아니에요. 코딩이 일의 중심이고, 보통 고객이 제품을 사기로 계약한 뒤에 투입돼요. <span class="src">(출처: <a href="https://www.fullstack.com/blog/forward-deployed-engineer-vs-solutions-architect-who-designs-who-ships">Fullstack</a>)</span></p>
+
+    <h4>이름을 하나씩 풀어 보면</h4>
+    <dl class="gloss">
+      <dt>Forward (포워드)</dt>
+      <dd>"앞으로", "앞쪽에"라는 뜻이에요. 회사 안쪽이 아니라 맨 앞, 즉 고객이 있는 곳을 가리켜요.</dd>
+      <dt>Deployed (디플로이드)</dt>
+      <dd>"배치된", "내보내진"이라는 뜻이에요. 필요한 곳에 사람을 보내 자리 잡게 했다는 말이에요.</dd>
+      <dt>Engineer (엔지니어)</dt>
+      <dd>기술로 문제를 푸는 사람이에요. 여기서는 소프트웨어를 만드는 개발자를 말해요.</dd>
+    </dl>
+    <p>세 단어를 합치면 "앞쪽 현장에 배치된 엔지니어"가 돼요. 본사 사무실에 앉아 있는 대신, 고객이 일하는 현장에 나가 있는 개발자라는 뜻이죠.</p>
+
+    <div class="callout analogy">
+      <span class="label">비유로 이해하기</span>
+      <p>군대에는 '전진 배치'라는 말이 있어요. 부대를 본부에 두지 않고, 일이 실제로 벌어지는 앞쪽 지역에 미리 보내 두는 것이에요. FDE라는 이름도 이 느낌과 닮았어요. 회사의 본부(본사 연구실)가 아니라, 고객이라는 '현장'에 엔지니어를 보내 두는 거예요.</p>
+    </div>
+
+    <h4>FDE의 핵심 특징 3가지</h4>
+    <div class="cards">
+      <div class="card">
+        <span class="ico blue">1</span>
+        <h5>고객 곁에서 일해요</h5>
+        <p>본사가 아니라 고객 회사 안에서 일해요. 팔란티어의 한 FDE는 보통 일주일에 3~4일을 고객사 사무실에서 보냈다고 회고했어요. <span class="src">(출처: <a href="https://nabeelqu.substack.com/p/reflections-on-palantir">Nabeel Qureshi</a>)</span></p>
+      </div>
+      <div class="card">
+        <span class="ico green">2</span>
+        <h5>직접 코드를 짜요</h5>
+        <p>계획서만 쓰고 떠나지 않아요. 데이터를 연결하고 프로그램을 만들고 설치하는 일까지 손수 해요.</p>
+      </div>
+      <div class="card">
+        <span class="ico orange">3</span>
+        <h5>"실제로 돌아가는가"로 평가받아요</h5>
+        <p>FDE의 성과 기준은 고객 환경에서 실제로 돌아가는 시스템이에요. <span class="src">(출처: <a href="https://www.datacamp.com/blog/what-is-forward-deployed-engineer">DataCamp</a>)</span></p>
+      </div>
+    </div>
+
+    <h4>쉬운 비유 두 가지</h4>
+    <p><b>맞춤 정장 재단사</b>를 떠올려 보세요. 가게에 걸린 기성복은 누구에게나 대충 맞지만, 내 몸에 딱 맞지는 않아요. 재단사는 손님의 치수를 직접 재고, 입어 보게 하면서 옷을 고쳐요. FDE도 회사가 만든 "기성복 같은 제품"을 고객 회사에 딱 맞게 고쳐 입혀 줘요.</p>
+    <p><b>왕진 의사</b>도 비슷해요. 보통은 환자가 병원에 가지만, 왕진 의사는 환자의 집으로 찾아가요. 그래야 그 집의 생활 환경까지 보고 더 정확히 치료할 수 있거든요. FDE도 고객의 일터에 직접 가서, 그곳의 사정을 눈으로 보며 문제를 풀어요.</p>
+
+    <div class="callout easy">
+      <span class="label">쉽게 말하면</span>
+      <p>FDE는 "본사 연구실이 아니라 고객 회사에 출근하는 개발자"예요. 고객 곁에서 문제를 듣고, 직접 코드를 짜서, 실제로 돌아가게 만드는 사람이에요.</p>
+    </div>
+  </article>
+
+  <!-- ===================== 2장 ===================== -->
+  <article class="chapter" id="ch-2">
+    <header>
+      <span class="ch-no">2장</span>
+      <h3>AI 트랜스포메이션과 '마지막 1마일'</h3>
+      <p class="summary">좋은 AI가 있어도 회사 현장에서 실제로 쓰이기까지는 큰 간극이 있고, FDE는 그 간극을 메우는 사람이에요.</p>
+    </header>
+
+    <h4>AI 트랜스포메이션이 뭘까요?</h4>
+    <p>트랜스포메이션(transformation)은 "모습이 완전히 바뀌는 것"을 뜻해요. 그래서 AI 트랜스포메이션은 회사가 일하는 방식을 AI를 중심으로 새롭게 바꾸는 것을 말해요. 우리나라에서는 줄여서 AX(AI 전환)라고도 불러요.</p>
+    <p>예를 들어 고객 문의에 답하거나, 서류를 검토하거나, 재고를 예측하는 일을 AI가 돕게 만드는 거예요. 단순히 AI 프로그램을 하나 사는 것이 아니라, 사람들의 일하는 순서와 습관까지 바뀌어야 진짜 트랜스포메이션이에요.</p>
+
+    <div class="callout term">
+      <span class="label">용어 풀이</span>
+      <p><b>시범사업(파일럿, POC)</b>: 본격적으로 도입하기 전에 작게 먼저 해 보는 실험이에요. POC는 "개념 증명(Proof of Concept)"의 줄임말로, "이 아이디어가 정말 되는지 확인해 보자"는 뜻이에요. <b>운영(프로덕션)</b>은 실험이 끝나고 실제 업무에 매일 쓰는 단계예요.</p>
+      <p><b>생성형 AI</b>: 글, 그림, 답변 같은 새로운 결과물을 만들어 내는 AI예요. ChatGPT나 Claude 같은 AI 챗봇이 대표적이에요.</p>
+    </div>
+
+    <h4>왜 AI 도입은 시범에서 멈출까요?</h4>
+    <p>많은 회사가 AI를 시험해 보지만, 실제 업무로 이어지는 경우는 생각보다 적어요. MIT 연구진이 2025년에 낸 보고서에 따르면, 기업의 생성형 AI 시범사업 대부분(약 95%)이 회사 손익에 뚜렷한 성과를 내지 못했어요. 손익은 회사가 번 돈에서 쓴 돈을 뺀 결과예요. <span class="src">(출처: <a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/">Fortune</a>)</span></p>
+    <p>보고서는 그 원인을 장비나 규제보다 '학습 격차'에서 찾았어요. 대부분의 AI 시스템이 사용자의 피드백을 기억하지 못하고, 회사마다 다른 상황에 맞춰 적응하지 못하고, 시간이 지나도 나아지지 않는다는 거예요. <span class="src">(출처: <a href="https://www.theregister.com/2025/08/18/generative_ai_zero_return_95_percent">The Register</a>)</span></p>
+
+    <div class="callout warn">
+      <span class="label">주의</span>
+      <p>이 보고서는 300여 개 사례 검토와 인터뷰·설문을 바탕으로 한 '예비 결과'예요. 매체마다 "95%가 수익이 없다", "95%가 시범 단계에서 멈췄다"처럼 조금씩 다르게 소개해요. 그러니 "대부분이 뚜렷한 성과를 못 냈다" 정도로 이해하면 돼요. <span class="src">(출처: <a href="https://virtualizationreview.com/Articles/2025/08/19/MIT-Report-Finds-Most-AI-Business-Investments-Fail-Reveals-GenAI-Divide.aspx">Virtualization Review</a>)</span></p>
+    </div>
+
+    <h4>OpenAI가 말하는 '배포 격차'</h4>
+    <p>ChatGPT를 만든 회사 OpenAI에서 FDE 조직을 이끄는 콜린 자비스(Colin Jarvis)는 이 문제를 '배포 격차(deployment gap)'라고 불러요. AI 모델이 할 수 있어 보이는 것과, 사람들이 실제로 믿고 쓸 수 있는 것 사이의 거리라는 뜻이에요.</p>
+    <p class="pull">기업 AI가 막히는 이유의 약 80%는 모델 성능이 아니라 배포와 신뢰의 문제예요. 모델 탓은 20% 이하예요.</p>
+    <p>자비스의 말을 정리하면 이렇게 돼요. AI가 똑똑하지 않아서가 아니라, 회사 안에 제대로 들여놓고 믿게 만드는 과정이 어렵다는 뜻이에요. <span class="src">(출처: <a href="https://thenextweb.com/news/openai-colin-jarvis-enterprise-ai-deployment-fde-humanx">The Next Web</a>)</span></p>
+
+    <figure class="fig">
+      <svg viewBox="0 0 760 300" role="img" aria-label="왼쪽의 AI 모델과 오른쪽의 회사 현장 사이에 간극이 있고, FDE가 그 위에 다리를 놓아 둘을 잇는 그림">
+        <rect x="20" y="110" width="210" height="110" rx="14" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:2"/>
+        <text x="125" y="158" text-anchor="middle" font-size="16" font-weight="700">AI 모델</text>
+        <text x="125" y="186" text-anchor="middle" font-size="14" class="muted">똑똑하지만 범용</text>
+        <rect x="530" y="110" width="210" height="110" rx="14" style="fill:var(--surface);stroke:var(--green);stroke-width:2"/>
+        <text x="635" y="158" text-anchor="middle" font-size="16" font-weight="700">회사 현장</text>
+        <text x="635" y="186" text-anchor="middle" font-size="14" class="muted">데이터·규칙·사람들</text>
+        <line x1="250" y1="250" x2="510" y2="250" style="stroke:var(--fg-3);stroke-width:2;stroke-dasharray:6 6"/>
+        <text x="380" y="280" text-anchor="middle" font-size="14" class="muted">간극 = 마지막 1마일</text>
+        <path d="M 230 140 Q 380 20 530 140" style="fill:none;stroke:var(--orange);stroke-width:6;stroke-linecap:round"/>
+        <rect x="320" y="52" width="120" height="40" rx="20" style="fill:var(--orange)"/>
+        <text x="380" y="78" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--surface)">FDE</text>
+        <text x="380" y="150" text-anchor="middle" font-size="15">연결 · 맞춤 · 실제 운영</text>
+        <text x="380" y="176" text-anchor="middle" font-size="14" class="muted">현장에 맞게 다리를 놓아요</text>
+      </svg>
+      <figcaption>AI 모델과 회사 현장 사이의 간극을 FDE가 다리처럼 이어 줘요.</figcaption>
+    </figure>
+
+    <div class="callout analogy">
+      <span class="label">비유로 이해하기</span>
+      <p>택배를 생각해 보세요. 물건은 큰 물류센터까지 빠르게 오지만, 마지막에 우리 집 문 앞까지 오는 구간이 가장 손이 많이 가요. 골목도 다르고, 집집마다 사정이 다르거든요. 이 마지막 구간을 '라스트 마일(마지막 1마일)'이라고 해요. AI도 마찬가지예요. 좋은 모델은 이미 있지만, 각 회사의 문 앞까지 배달해 실제로 쓰게 만드는 마지막 구간이 가장 어려워요.</p>
+    </div>
+
+    <h4>그래서 FDE가 필요해요</h4>
+    <p>회사마다 데이터가 저장된 곳도, 일하는 규칙도, 쓰는 사람도 달라요. 이런 차이는 본사 연구실에서는 잘 보이지 않아요. 그래서 누군가는 현장에 들어가 직접 보고, 연결하고, 고쳐야 해요. 그 일을 맡는 사람이 바로 FDE예요.</p>
+    <p>OpenAI도 이런 '배포 격차'를 메우려고 2025년 초에 FDE 팀을 만들었어요. <span class="src">(출처: <a href="https://openai.com/index/forward-deployed-engineering-means/">OpenAI</a>)</span> 코히어(Cohere)의 CEO 에이단 고메즈도 프로젝트 초기에 엔지니어를 보내면 신뢰가 쌓이고 고객이 정확히 필요한 것을 얻는다고 말했어요. <span class="src">(출처: <a href="https://www.eweek.com/news/openai-anthropic-cohere-ai-hiring/">eWeek</a>)</span></p>
+
+    <div class="callout easy">
+      <span class="label">쉽게 말하면</span>
+      <p>AI는 이미 충분히 똑똑해요. 문제는 그 AI를 각 회사의 일터에 맞게 들여놓는 '마지막 구간'이에요. FDE는 그 마지막 구간을 책임지는 사람이에요.</p>
+    </div>
+  </article>
+
+  <!-- ===================== 3장 ===================== -->
+  <article class="chapter" id="ch-3">
+    <header>
+      <span class="ch-no">3장</span>
+      <h3>FDE의 역사</h3>
+      <p class="summary">FDE는 팔란티어라는 회사에서 시작되었고, 2025~2026년 AI 붐과 함께 전 세계와 한국으로 퍼졌어요.</p>
+    </header>
+
+    <h4>시작은 팔란티어</h4>
+    <p>FDE의 원조는 미국의 데이터 분석·국방 기술 회사인 팔란티어(Palantir)로 널리 알려져 있어요. <span class="src">(출처: <a href="https://www.etnews.com/20260419000009">전자신문</a>)</span> 팔란티어의 초기 고객은 정보기관이었어요. 정보기관은 보안 때문에 자기들이 무엇이 필요한지 평범한 방법으로는 밝힐 수 없었어요. 그래서 팔란티어는 엔지니어를 고객 옆에 직접 붙여 일하게 했어요. <span class="src">(출처: <a href="https://www.interviewbit.com/varsity/blog/palantir-fde/">InterviewBit</a>)</span></p>
+    <p>이 방식이 언제 시작됐는지는 자료마다 조금씩 달라요. 대략 2000년대 후반~2010년대 초에 자리 잡았다고 보면 돼요. 2006년에 13번째 직원으로 입사한 셰얌 산카르(Shyam Sankar)가 이 모델을 만든 인물로 꼽히고, 그는 나중에 팔란티어의 사장 겸 CTO(기술을 책임지는 최고 임원)가 되었어요. <span class="src">(출처: <a href="https://www.simpliaxis.com/resources/palantir-origin-of-the-fde">Simpliaxis</a>)</span></p>
+
+    <h4>Dev, Delta, Echo: 팔란티어의 세 역할</h4>
+    <p>팔란티어 안에는 일하는 방식에 따라 세 가지 역할이 있었어요. <span class="src">(출처: <a href="https://www.oxagile.com/article/forward-deployed-palantir-style/">Oxagile</a>)</span></p>
+    <div class="cards">
+      <div class="card">
+        <span class="ico indigo">D</span>
+        <h5>Dev (개발자)</h5>
+        <p>본사에서 핵심 제품을 만들어요. "하나의 기능을 많은 고객에게" 주는 역할이에요.</p>
+      </div>
+      <div class="card">
+        <span class="ico orange">Δ</span>
+        <h5>Delta (델타)</h5>
+        <p>고객 현장에서 제품을 실제로 설치하고 맞춤 개발해요. "한 고객에게 많은 기능을" 주는 역할로, 오늘날 FDE에 해당해요. 정식 직함은 FDSE(Forward Deployed Software Engineer)예요.</p>
+      </div>
+      <div class="card">
+        <span class="ico teal">E</span>
+        <h5>Echo (에코)</h5>
+        <p>고객의 목표와 사람들을 이해하고 도입을 돕는 역할이에요. 지금은 'Deployment Strategist(배포 전략가)'라는 직함으로 뽑아요. <span class="src">(출처: <a href="https://jobs.lever.co/palantir/6940fc9a-b79c-4935-a90f-1c6a02e54fb1">Palantir 채용</a>)</span></p>
+      </div>
+    </div>
+    <p>지금도 팔란티어 채용 사이트에는 "Delta"와 "Dev" 팀이 따로 나뉘어 있어요. <span class="src">(출처: <a href="https://jobs.lever.co/palantir?team=Delta">Palantir 채용</a>)</span> 팔란티어는 공고에서 "우리가 이 독특한 직무를 개척했다"고 스스로 소개해요. <span class="src">(출처: <a href="https://jobs.lever.co/palantir/8c38feb7-7ca8-429e-9643-efffe2fe0428">Palantir 채용</a>)</span></p>
+
+    <h4>2025~2026년, FDE 붐이 일어나다</h4>
+    <p>오랫동안 FDE는 팔란티어만의 독특한 직업이었어요. 그런데 생성형 AI가 퍼지면서 상황이 바뀌었어요. 2장에서 본 '마지막 1마일' 문제를 풀 사람이 필요해졌기 때문이에요. 아래는 주요 사건을 순서대로 정리한 연표예요.</p>
+    <ol class="steps">
+      <li><b>2000년대 후반~2010년대 초 · 팔란티어</b><span>정보기관 고객 곁에 엔지니어를 직접 보내는 방식이 생겨났어요.</span></li>
+      <li><b>2025년 초 · OpenAI</b><span>콜린 자비스가 '배포 격차'를 메우기 위해 FDE 팀을 세웠어요. <span class="src">(출처: <a href="https://openai.com/index/forward-deployed-engineering-means/">OpenAI</a>)</span></span></li>
+      <li><b>2025년 6월 · 투자 회사 a16z의 글</b><span>"FDE는 스타트업에서 가장 핫한 직업"이라는 글이 나오면서 이 표현이 널리 퍼졌어요. <span class="src">(출처: <a href="https://a16z.com/services-led-growth/">a16z</a>)</span></span></li>
+      <li><b>2025~2026년 · 빅테크와 AI 회사들의 합류</b><span>빅테크(아주 큰 IT 회사)와 AI 회사들이 뛰어들었어요. Claude를 만든 Anthropic, Scale AI, Databricks, Harvey, Salesforce, Google Cloud 등이 FDE 직무를 만들었어요. Sierra는 비슷한 역할을 '에이전트 엔지니어'라고 불러요.</span></li>
+      <li><b>2026년 5월 · OpenAI Deployment Company</b><span>OpenAI가 FDE를 고객 조직에 보내는 자회사를 세우고, 영국 회사 토모로를 인수해 약 150명의 FDE·배포 전문가를 맞이하기로 했어요. <span class="src">(출처: <a href="https://openai.com/index/openai-launches-the-deployment-company">OpenAI</a>)</span></span></li>
+      <li><b>2026년 10월 · Anthropic Claude Frontier Academy</b><span>2027년 말까지 1만 명의 'Frontier Deployed Engineer'를 키우겠다는 목표를 발표했어요. 아직은 목표일 뿐 결과는 아니에요. <span class="src">(출처: <a href="https://www.anthropic.com/news/claude-frontier-academy">Anthropic</a>)</span></span></li>
+    </ol>
+
+    <h4>어떤 회사들이 FDE를 두고 있을까요?</h4>
+    <ul>
+      <li><b>Anthropic</b>: 'Applied AI' 조직에 FDE가 있어요. 가장 중요한 고객사에 직접 들어가 Claude 모델로 실제 서비스를 만든다고 공고에 적혀 있어요. <span class="src">(출처: <a href="https://www.anthropic.com/careers/jobs/4985877008">Anthropic 채용</a>)</span></li>
+      <li><b>Scale AI</b>: 생성형 AI 프로젝트를 고객과 함께 이끄는 FDE를 뽑아요. <span class="src">(출처: <a href="https://job-boards.greenhouse.io/scaleai/jobs/4593571005">Scale AI 채용</a>)</span></li>
+      <li><b>Databricks</b>: 가장 전략적인 고객과 데이터·AI 시스템을 설계하고 만들고 운영하는 FDE 팀이 있어요. <span class="src">(출처: <a href="https://www.databricks.com/company/careers/professional-services-operations/sr-forward-deployed-engineer-8657065002">Databricks 채용</a>)</span></li>
+      <li><b>Sierra</b>: FDE 대신 '에이전트 엔지니어'라는 이름을 일부러 써요. 에이전트는 스스로 단계를 밟아 일을 처리하는 AI예요(7장 참고). 기술 업무라는 성격을 더 잘 담기 위해서래요. <span class="src">(출처: <a href="https://sierra.ai/blog/meet-the-ai-agent-engineer">Sierra</a>)</span></li>
+      <li><b>Harvey(법률 AI)</b>: 대형 로펌과 기업 법무팀에 상주하는 FDE를 뽑아요. <span class="src">(출처: <a href="https://www.harvey.ai/company/careers/e8dbf438-3086-42af-810e-4f4459cf7400">Harvey 채용</a>)</span></li>
+      <li><b>Salesforce</b>: 고객과 직접 일하는 FDE를 포함해 수천 개의 직무를 늘렸어요. <span class="src">(출처: <a href="https://www.salesforce.com/news/stories/forward-deployed-engineers-making-ai-jobs-more-human/">Salesforce</a>)</span></li>
+      <li><b>Google Cloud</b>: AI 전담 FDE 조직을 꾸리며 여러 나라에서 사람을 모았어요. <span class="src">(출처: <a href="https://www.ciodive.com/news/google-cloud-forward-deployed-engineering-jobs/820233/">CIO Dive</a>)</span></li>
+      <li><b>AWS</b>: FDE를 위한 기술 자격증 2종과 무료 교육 과정 3종을 발표했어요. <span class="src">(출처: <a href="https://www.ciodive.com/news/anthropic-aws-forward-deployed-engineer-certifications/832308/">CIO Dive</a>)</span></li>
+    </ul>
+
+    <h4>채용공고는 얼마나 늘었을까요?</h4>
+    <p>FDE 채용공고가 빠르게 늘었다는 보도가 많아요. 다만 조사 기관마다 숫자가 달라서, 대략 "수백~1,000% 이상" 늘었다고 이해하는 게 좋아요.</p>
+    <ul>
+      <li>채용 사이트 Indeed 자료: 2025년 1월에서 9월 사이 월간 공고가 800% 이상 늘었어요. <span class="src">(출처: <a href="https://www.fastcompany.com/91435680/postings-for-this-ai-job-are-up-800">Fast Company</a>)</span></li>
+      <li>Indeed 자료: 2025년 4월 643건에서 2026년 4월 5,330건으로, 약 729% 늘었어요. <span class="src">(출처: <a href="https://www.cpomagazine.com/?p=42726">CPO Magazine</a>)</span></li>
+      <li>노동시장 분석 회사 Lightcast 자료: 2026년 1~8월 공고가 1년 전보다 1,000% 이상 늘었어요. 같은 기간 테크 전체 공고는 13% 늘었어요. <span class="src">(출처: <a href="https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/">Fortune</a>)</span></li>
+    </ul>
+    <div class="callout warn">
+      <span class="label">주의</span>
+      <p>처음 숫자가 워낙 작았기 때문에 증가율이 크게 보이는 거예요. 10명이 100명이 되어도 900% 증가니까요. 또 공고 수는 실제로 몇 명이 뽑혔는지, 원래 있던 직무의 이름만 바뀐 것인지는 알려 주지 않아요. <span class="src">(출처: <a href="https://kdnuggets.com/forward-deployed-engineer-ais-hottest-new-career-or-consulting-with-a-better-title">KDnuggets</a>)</span></p>
+    </div>
+
+    <h4>한국에서는?</h4>
+    <p>한국에서도 2026년 들어 FDE 이야기가 크게 늘었어요. 삼성SDS, KT, LG CNS 같은 큰 IT 회사들이 FDE를 늘리거나 기르겠다고 잇달아 발표했어요. <span class="src">(출처: <a href="https://www.newsis.com/view/NISX20260908_0003780077">뉴시스</a>, <a href="https://biz.sbs.co.kr/amp/article/20000329042">SBS Biz</a>, <a href="https://en.edaily.co.kr/news/eda202607055242">이데일리</a>)</span> 회사별 숫자와 국내 공고 현황은 12장에서 자세히 정리해요.</p>
+
+    <div class="callout analogy">
+      <span class="label">비유로 이해하기</span>
+      <p>FDE의 역사는 한 동네 식당의 비밀 레시피가 전국으로 퍼진 것과 비슷해요. 처음엔 팔란티어라는 한 가게만 쓰던 방식이었는데, AI라는 큰 손님이 몰려오자 다른 가게들도 앞다투어 따라 하게 된 거예요.</p>
+    </div>
+    <div class="callout easy">
+      <span class="label">쉽게 말하면</span>
+      <p>FDE는 팔란티어에서 시작됐어요. 2025~2026년 AI 회사와 빅테크가 너도나도 따라 하면서 유명해졌고, 한국 대기업들도 FDE를 키우기 시작했어요.</p>
+    </div>
+  </article>
+
+  <!-- ===================== 4장 ===================== -->
+  <article class="chapter" id="ch-4">
+    <header>
+      <span class="ch-no">4장</span>
+      <h3>비슷한 직업과 무엇이 다를까</h3>
+      <p class="summary">FDE는 고객 곁에서 직접 코드를 짜고, 실제로 돌아가는 시스템을 남긴다는 점에서 다른 직업과 달라요.</p>
+    </header>
+
+    <p>FDE와 비슷해 보이는 직업이 꽤 많아요. 모두 기술과 고객 사이 어딘가에 있거든요. 실제로 FDE는 회사마다 정의가 표준화되어 있지 않아서 헷갈리기 쉬워요. <span class="src">(출처: <a href="https://www.techtarget.com/it-infrastructure/tip/When-should-you-adopt-the-forward-deployed-model">TechTarget</a>)</span> 아래 표로 한눈에 비교해 볼게요.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>직업</th><th>주로 누구와 일하나</th><th>코드를 직접 짜나</th><th>결과물</th><th>한 줄 비유</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>소프트웨어 엔지니어(제품팀)</td><td>회사 안의 동료</td><td>많이 짜요</td><td>많은 고객이 함께 쓰는 제품 기능</td><td>공장에서 기성복을 만드는 사람</td></tr>
+          <tr><td>솔루션·세일즈 엔지니어</td><td>제품을 살까 고민하는 고객</td><td>시연(데모) 정도</td><td>시연, 기술 검증, 계약 성사</td><td>시식 코너 직원</td></tr>
+          <tr><td>솔루션 아키텍트</td><td>고객의 기술 담당자</td><td>시험용 정도</td><td>구현 설계도</td><td>집의 설계도를 그리는 건축가</td></tr>
+          <tr><td>컨설턴트</td><td>고객의 경영진</td><td>거의 안 짜요</td><td>보고서, 로드맵</td><td>처방전을 써 주는 의사</td></tr>
+          <tr><td>고객 성공(CS)</td><td>제품을 이미 쓰는 고객</td><td>거의 안 짜요</td><td>잘 쓰고 있는지 관리, 관계 유지</td><td>단골손님을 챙기는 매니저</td></tr>
+          <tr><td>ML 엔지니어</td><td>연구자, 데이터 팀</td><td>많이 짜요</td><td>AI 모델 자체</td><td>엔진을 만드는 사람</td></tr>
+          <tr class="hl"><td><b>FDE</b></td><td>고객 현장의 실무자와 임원</td><td>많이 짜요</td><td>고객 현장에서 실제로 돌아가는 시스템</td><td>엔진을 실제 자동차에 달아 주는 정비사 겸 설계자</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>표의 내용은 여러 비교 자료를 바탕으로 정리했어요. 한 줄 비유는 이해를 돕기 위해 만든 표현이에요. <span class="src">(출처: <a href="https://www.designgurus.io/answers/detail/forward-deployed-engineer-vs-solutions-architect-vs-software-engineer-what-is-the-difference">DesignGurus</a>, <a href="https://www.educative.io/courses/anthropic-forward-deployed-engineer-interview/fde-vs-solutions-ml-and-sales-engineers">Educative</a>)</span></p>
+
+    <h4>헷갈리는 쌍 1 · FDE와 소프트웨어 엔지니어</h4>
+    <p>둘 다 코드를 많이 짜요. 차이는 "누구를 위해 만드느냐"예요. 팔란티어식으로 말하면 소프트웨어 엔지니어(Dev)는 "하나의 기능을 많은 고객에게", FDE(Delta)는 "한 고객에게 많은 기능을" 줘요. <span class="src">(출처: <a href="https://www.oxagile.com/article/forward-deployed-palantir-style/">Oxagile</a>)</span> 제품팀 엔지니어는 고객을 거의 만나지 않지만, FDE는 고객 곁에서 매일 이야기를 들어요.</p>
+
+    <h4>헷갈리는 쌍 2 · FDE와 솔루션 엔지니어·솔루션 아키텍트</h4>
+    <p>솔루션 엔지니어는 주로 제품을 팔기 <b>전에</b> 시연을 하고 기술적으로 맞는지 확인해 줘요. FDE는 제품을 판 <b>뒤에</b> 실제로 운영될 코드를 써요. <span class="src">(출처: <a href="https://www.designgurus.io/answers/detail/forward-deployed-engineer-vs-solutions-architect-vs-software-engineer-what-is-the-difference">DesignGurus</a>)</span> 솔루션 아키텍트는 구현 계획을 설계하는 쪽에 가까워요. 한 자료는 이 차이를 "누가 설계하고, 누가 출시하는가"라고 표현했어요. <span class="src">(출처: <a href="https://www.fullstack.com/blog/forward-deployed-engineer-vs-solutions-architect-who-designs-who-ships">Fullstack</a>)</span></p>
+
+    <h4>헷갈리는 쌍 3 · FDE와 컨설턴트</h4>
+    <p>컨설턴트는 정해진 계약 기간 동안 보고서나 로드맵을 내고 떠나는 경우가 많아요. FDE는 제품 회사 소속으로, 시스템을 직접 만들고 실제로 돌아갈 때까지 남아 있어요. <span class="src">(출처: <a href="https://sdtimes.com/?p=60689">SD Times</a>)</span> 그래서 "FDE는 이름만 바꾼 컨설팅 아니냐"는 비판도 있어요. 이 이야기는 뒤의 장점·단점 부분에서 다시 다룰게요. <span class="src">(출처: <a href="https://kdnuggets.com/forward-deployed-engineer-ais-hottest-new-career-or-consulting-with-a-better-title">KDnuggets</a>)</span></p>
+
+    <div class="callout note">
+      <span class="label">알아두면 좋아요</span>
+      <p>직함은 회사마다 달라요. 구글 클라우드는 비슷한 역할을 "customer engineer", AWS는 "solutions architect"라고 부르기도 해요. 그러니 이름보다 실제로 무슨 일을 하는지를 보는 게 중요해요. <span class="src">(출처: <a href="https://www.tryexponent.com/blog/forward-deployed-engineer-vs-solutions-architect">Exponent</a>)</span></p>
+    </div>
+
+    <div class="callout analogy">
+      <span class="label">비유로 이해하기</span>
+      <p>새 집을 짓는다고 생각해 보세요. 컨설턴트는 "이런 집이 좋겠어요"라고 조언하고, 아키텍트는 설계도를 그려요. 세일즈 엔지니어는 모델하우스를 보여 줘요. FDE는 직접 현장에 와서 집주인과 이야기하며 망치를 들고 집을 짓고, 물이 잘 나오는지까지 확인해요.</p>
+    </div>
+    <div class="callout easy">
+      <span class="label">쉽게 말하면</span>
+      <p>FDE의 특징은 세 가지가 동시에 있다는 거예요. 고객 곁에 있고, 직접 코드를 짜고, 실제로 돌아가는 결과를 남겨요. 다른 직업은 이 중 한두 가지만 갖고 있어요.</p>
+    </div>
+  </article>
+</div>
+</section>
