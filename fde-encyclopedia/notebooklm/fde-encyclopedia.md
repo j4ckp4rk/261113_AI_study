@@ -703,13 +703,13 @@ AI 도구를 쓸 때는 이름, 주소, 전화번호 같은 개인정보는 넣�
 
 ### 12년차 전략 컨설턴트는 FDE 쪽으로 갈 수 있을까
 
-코딩이 주업인 FDE보다는, FDE와 짝을 이루는 '배포 전략가' 계열이 현실적인 입구예요. 구매 경력은 여기서 남들과 다른 무기가 돼요.
+코딩이 주업인 FDE보다는, FDE와 짝을 이루는 '배포 전략가' 계열이 현실적인 입구예요. B2B 영업에서 견적을 협상하고 투자를 검토한 경험은 여기서 남들과 다른 무기가 돼요.
 
-이 장은 실제 한 사람의 경력을 놓고 선택지를 따져 본 사례예요. 대기업 구매팀 2년, 초기 스타트업 전략기획 2년, 글로벌 전략컨설팅 펌 8년, 합쳐서 12년차예요. 코딩은 거의 해 본 적이 없어요. 3장에서 본 Delta(엔지니어)와 Echo(배포 전략가) 구분을 떠올리면 이해가 쉬워요.
+이 장은 실제 한 사람의 경력을 놓고 선택지를 따져 본 사례예요. 대기업에서 기업 고객 대상 장비 영업 2년, 초기 스타트업 전략기획 2년, 글로벌 전략컨설팅 펌 8년, 합쳐서 12년차예요. 영업 시절에는 고객사에 납품할 제안용 장비의 견적을 협상하고, 고객의 장비 투자 포트폴리오를 검토했어요. 개발은 잘 모르지만 SQL의 기본 구조는 알고, Python은 아직 못 해요. 3장에서 본 Delta(엔지니어)와 Echo(배포 전략가) 구분을 떠올리면 이해가 쉬워요.
 
 **▶ 비유로 이해하기:**
 
-축구팀으로 치면 FDE 엔지니어는 골을 넣는 공격수이고, 배포 전략가는 경기를 읽고 패스를 뿌리는 미드필더예요. 12년차 컨설턴트가 갑자기 공격수가 되기는 어렵지만, 미드필더 자리는 지금 실력 그대로 들어갈 수 있어요. 공을 다루는 기본기(코딩 기초)만 조금 더 익히면 돼요.
+축구팀으로 치면 FDE 엔지니어는 골을 넣는 공격수이고, 배포 전략가는 경기를 읽고 패스를 뿌리는 미드필더예요. 12년차 컨설턴트가 갑자기 공격수가 되기는 어렵지만, 미드필더 자리는 지금 실력 그대로 들어갈 수 있어요. 공을 다루는 기본기 중 하나(SQL)는 이미 갖고 있고, 나머지 하나(Python)만 더 익히면 돼요.
 
 #### 경력이 FDE 업무의 어디에 쓰일까
 
@@ -717,11 +717,12 @@ AI 도구를 쓸 때는 이름, 주소, 전화번호 같은 개인정보는 넣�
 ---|---|---  
 전략컨설팅 8년| 문제 정의, 임원 설득, 프로젝트 관리, 가치 숫자로 보여주기| 발견(discovery) 단계, 시범사업 범위 정하기, 임원 보고, 성과(ROI) 정리  
 스타트업 전략 2년| 빈 땅에서 처음부터 만들기, 빠른 실행| "빌더·창업자 경험"을 요구하는 공고 조건과 맞아요  
-대기업 구매 2년| 견적·발주·공급사 관리 업무를 안에서 해 본 경험| 구매 AI 회사에서 '현업을 아는 사람'으로 바로 통해요  
+B2B 장비 영업 2년| 제안 장비 견적 협상, 고객의 장비 투자 포트폴리오 검토| 고객이 "이 투자를 왜 해야 하는가"를 숫자로 설득하는 일, 계약 전후 고객 관계 관리  
+SQL 기본| 데이터 구조를 읽고 간단한 조회를 이해하는 힘| 고객 데이터가 어디에 어떻게 있는지 엔지니어와 같은 말로 이야기하기  
   
 **▶ 알아두면 좋아요:**
 
-McKinsey는 FDE를 설명하면서 "아주 좋은 컨설턴트가 아주 좋은 FDE가 된다"고 말했고, Databricks의 배포 전략가(Deployment Strategist) 공고는 "톱티어 컨설팅 펌에서 5년 이상"을 지원 자격 중 하나로 적어 두었어요. (출처: [McKinsey](https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-forward-deployed-engineer), [Databricks 공고](https://builtin.com/job/deployment-strategist/9127007))
+McKinsey는 FDE를 설명하면서 "아주 좋은 컨설턴트가 아주 좋은 FDE가 된다"고 말했고, Databricks의 배포 전략가(Deployment Strategist) 공고는 "톱티어 컨설팅 펌에서 5년 이상"을 지원 자격 중 하나로 적어 두었어요. 같은 공고는 1,000만 달러가 넘는 규모의 문제에서 비즈니스 가치를 숫자로 보여주는 일도 맡겨요. 장비 투자를 검토하던 경험과 바로 닮은 일이에요. (출처: [McKinsey](https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-forward-deployed-engineer), [Databricks 공고](https://builtin.com/job/deployment-strategist/9127007))
 
 #### 선택지 6가지
 
@@ -737,9 +738,9 @@ Sierra의 Agent Strategist, Decagon의 Agent PM이에요. 고객 상담용 AI �
 
 Anthropic Applied AI 조직의 직무예요. 고객사에 들어간 엔지니어 팀을 이끌고 납기와 성과를 책임져요. 컨설팅 매니저 일과 가장 닮았어요.
 
-##### 구매 AI 도메인 전문가
+##### AI 도입 매니저
 
-Zip, Omnea, Pactum 같은 구매 AI 회사의 솔루션 컨설턴트·배포 리드예요. 구매 실무 경력이 곧 자격이에요.
+OpenAI의 AI Deployment Manager처럼, 계약한 기업 고객이 AI를 실제로 쓰게 만드는 '판매 후' 직무예요. 기업 고객 영업과 시범사업 운영 경험이 그대로 쓰여요.
 
 ##### 국내 AX 리드
 
@@ -756,23 +757,27 @@ OpenAI 서울의 Strategy & Operations Lead, Partner Director 같은 사업 직�
 B. 에이전트 PM| Decagon Senior Agent PM, Strategic| "8년 이상… 톱티어 컨설팅 펌의 Senior manager 또는 동급"| 미국 기본급 24만~28.5만 달러| 매우 높음  
 A. 배포 전략가| Databricks Deployment Strategist| "톱티어 테크 회사나 컨설팅 펌에서 5년 이상 고객 대면 제품·딜리버리 역할" 또는 "스타트업 빌더·창업자 2년 이상"| 미국 중급 18.6만~25.6만 달러| 높음  
 C. 엔게이지먼트 매니저| Anthropic Engagement Manager, Applied AI| "프로그램·엔게이지먼트 관리 또는 딜리버리 리더십 5년 이상"| 미국 기본급 20만~30만 달러| 높음  
-D. 구매 AI| Zip AI Agent Solutions Consultant, Procurement| "구매 도구 구현 경험 4년 이상", AI 경험은 필요 없음| Zip 다른 솔루션 컨설턴트 직무 13만~15만 달러| 높음 (구매 구현 경험이 2년뿐이라 보완 필요)  
-A. 배포 전략가(한국)| Palantir 서울 Deployment Strategist| 한·영 비즈니스 유창성 필수, 코딩은 우대 사항, 출장 25~75%| 공개 안 됨| 중간~높음 (일부는 신입 공고라 경력직 공고 확인 필요)  
+D. AI 도입 매니저| OpenAI AI Deployment Manager| 판매 후 도입·활성화 담당, 시범사업을 범위 설정부터 임원 보고까지 이끎| 원문 확인 필요| 높음 (데이터·시스템 제약을 이해하는 기술 소양 요구)  
+A. 배포 전략가(한국)| Palantir 서울 Deployment Strategist| 한·영 비즈니스 유창성 필수, 코딩(Python·SQL 등)은 우대 사항, 출장 25~75%| 공개 안 됨| 중간~높음 (일부는 신입 공고라 경력직 공고 확인 필요)  
 E. 국내 AX| PwC 코리아·IT 기업 AX 컨설턴트| AX 전략·과제 도출·로드맵, AX 시범사업 기획| 공개 안 됨| 높음 (가장 쉽게 옮길 수 있지만, 하는 일이 지금과 가장 비슷해요)  
   
-출처: [Decagon](https://www.indexventures.com/startup-jobs/decagon/senior-agent-product-manager-strategic-1/) · [Databricks](https://www.builtinaustin.com/job/deployment-strategist/9268525) · [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5017903008) · [Zip(구매)](https://www.tealhq.com/job/ai-agent-solutions-consultant-procurement_8f56cd7e-4fad-4573-8685-124bb5f07bdc) · [Zip(솔루션)](https://builtin.com/job/ai-solutions-consultant/9048857) · [Palantir 서울](https://jobs.lever.co/palantir/2e193bdf-e668-49c1-ba32-66cc1aa131a4) · [PwC 코리아](https://www.pwc.com/kr/ko/career/experienced/r260209.html) · [국내 AX 공고](https://career.rememberapp.co.kr/job/posting/298030). '적합도'는 공고 문구와 경력을 맞대어 본 이 백과사전의 판단이에요.
+출처: [Decagon](https://www.indexventures.com/startup-jobs/decagon/senior-agent-product-manager-strategic-1/) · [Databricks](https://www.builtinaustin.com/job/deployment-strategist/9268525) · [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5017903008) · [OpenAI](https://openai.com/careers/ai-deployment-manager-new-york-city/) · [Palantir 서울](https://jobs.lever.co/palantir/2e193bdf-e668-49c1-ba32-66cc1aa131a4) · [PwC 코리아](https://www.pwc.com/kr/ko/career/experienced/r260209.html) · [국내 AX 공고](https://career.rememberapp.co.kr/job/posting/298030). '적합도'는 공고 문구와 경력을 맞대어 본 이 백과사전의 판단이에요.
 
-#### 구매 경력이 숨은 무기인 이유
+#### B2B 영업 경험이 숨은 무기인 이유
 
-지금 구매 분야는 AI 에이전트가 빠르게 들어오는 곳이에요. 2026년에만 Lio(3,000만 달러), Pivot(4,000만 달러), Didero(3,000만 달러) 같은 구매 AI 스타트업이 투자를 받았어요. (출처: [TechCrunch](https://techcrunch.com/2026/03/05/lio-ai-series-a-a16z-30m-raise-automate-enterprise-procurement/), [SiliconANGLE](https://siliconangle.com/2026/05/21/pivot-pulls-40m-push-agentic-ai-deeper-enterprise-procurement/), [SiliconANGLE](https://siliconangle.com/2026/02/12/didero-raises-30m-series-expand-agentic-ai-enterprise-procurement/)) 한국에서는 엠로가 견적 요청부터 업체 선정, 발주 상신까지 자동으로 처리하는 구매 에이전트를 내놓았어요. (출처: [바이라인네트워크](https://byline.network/2026/11/17-615/))
+FDE 프로젝트의 출발점은 "이 AI에 돈을 쓸 가치가 있는가"를 고객 임원에게 설득하는 일이에요. 장비 견적을 협상하고 고객의 장비 투자 포트폴리오를 검토해 본 사람은, 고객이 돈을 쓰기 전에 무엇을 따지는지 몸으로 알아요. 실제로 FDE 경력직은 솔루션 엔지니어처럼 고객 대면 기술 영업 직무 출신이 많고, 구매 AI 회사 Omnea의 AI 배포 리드 공고는 솔루션 컨설팅·가치 엔지니어링(고객에게 도입 효과를 숫자로 계산해 보여주는 일) 경험을 요구해요. (출처: [Turing](https://work.turing.com/r/voB8q15QDa), [Omnea 공고](https://wellfound.com/jobs/4849906-ai-deployment-lead))
 
-Harvey가 변호사 출신을 'Legal Engineer'로 뽑듯이, 구매 AI 회사는 구매를 아는 사람이 필요해요. "구매 실무 + 전략컨설팅 + AI 배포"를 모두 가진 사람은 드물어서, 이 조합 자체가 차별점이 돼요. (출처: [Harvey 공고](https://builtin.com/job/legal-engineer-house/9778980))
+협상 경험은 조금 더 특별한 문을 열어 줘요. Pactum은 기업 대신 공급사와 협상하는 AI 에이전트를 만드는 회사이고, 협상·구매 컨설턴트를 뽑고 있어요(미국 원격, 기본급 10만~12만 달러). 보수는 낮은 편이지만 "견적 협상을 해 본 사람"이 곧 도메인 전문가가 되는 영역이에요. (출처: [Pactum 공고](https://careers.atomico.com/companies/pactum-ai-2/jobs/89788614-procurement-consultant-us), [Built In](https://builtin.com/articles/pactum-raises-54m-series-c-20250610))
+
+**▶ 주의:**
+
+4장에서 본 것처럼 FDE와 세일즈 엔지니어는 다른 직업이에요. 영업 경험은 고객을 설득하는 힘으로 쓰되, 지원할 때는 "계약을 따낸 사람"보다 "계약 뒤에 실제로 작동하게 만든 사람"으로 경력을 설명하는 편이 좋아요. 일부 FDE 직무가 실제로는 세일즈 엔지니어에 가깝다는 비판(13장)도 있으니, 면접에서 하는 일을 꼭 확인하세요.
 
 #### 채워야 할 빈칸
 
-##### SQL·Python 기초
+##### Python 기초
 
-Palantir 배포 전략가는 '우대', Deloitte FDE와 Scale AI 코딩 트랙은 '필수'예요. 데이터를 직접 열어 볼 수 있는 수준이 목표예요.
+SQL 기본은 이미 있으니, 가장 큰 빈칸은 Python이에요. Palantir 배포 전략가는 '우대', Deloitte FDE와 Scale AI 코딩 트랙은 '필수'예요. 개발자가 아니라 "AI API를 불러 데모를 돌릴 수 있는 수준"이 목표예요.
 
 ##### 프롬프트·평가(evals)
 
@@ -786,10 +791,10 @@ Databricks는 시범 제품(MVP) 정의와 엔지니어용 PRD 작성을 요구�
 
 #### 90일 전환 계획 제안
 
-  1. **1~30일 · 기초 체력** SQL로 구매 데이터(발주·공급사 목록 같은 예시 데이터)를 집계해 보고, Python으로 LLM API를 한 번 불러 봐요. 목표는 개발자가 되는 게 아니라 "엔지니어와 같은 말로 대화하기"예요.
-  2. **31~60일 · 구매 에이전트 데모** 견적서 3장을 비교해 추천 공급사와 이유를 써 주는 작은 에이전트를 만들어요. 질문 30개짜리 평가표를 만들어 정확도를 재고, 고친 과정을 기록해요.
+  1. **1~30일 · Python 첫걸음** Python 기초 문법을 익히고, 이미 아는 SQL로 뽑은 표를 Python으로 읽어 요약해 봐요. 그다음 LLM API를 한 번 불러 봐요. AI 코딩 도우미에게 코드를 설명받으며 배우면 처음부터 혼자 하는 것보다 빨라요. 목표는 개발자가 되는 게 아니라 "엔지니어와 같은 말로 대화하기"예요.
+  2. **31~60일 · 투자 검토 에이전트 데모** 장비 제안서 3개를 넣으면 가격, 유지비, 납기를 비교하고 추천안과 이유를 써 주는 작은 에이전트를 만들어요. 질문 30개짜리 평가표로 정확도를 재고, 고친 과정을 기록해요. 영업 시절 해 본 일이라 '좋은 답'의 기준을 직접 정할 수 있어요.
   3. **61~75일 · 포트폴리오** 데모를 한 장짜리 PRD와 3분 영상으로 정리해요. "문제 → 시범 범위 → 평가 결과 → 도입하면 생기는 가치(금액)" 순서로, 컨설턴트의 강점을 그대로 보여줘요.
-  4. **76~90일 · 지원과 인터뷰** 직함을 넓게 검색해요(Deployment Strategist, Forward Deployed Strategist, Agent Strategist, AI Deployment Lead). Palantir 면접은 '문제 분해' 라운드가 핵심이라는 후기가 많고, 케이스 인터뷰 버릇처럼 묻지 않은 시장 규모부터 추정하면 감점된다는 조언도 있어요.
+  4. **76~90일 · 지원과 인터뷰** 직함을 넓게 검색해요(Deployment Strategist, Forward Deployed Strategist, Agent Strategist, AI Deployment Manager). Palantir 면접은 '문제 분해' 라운드가 핵심이라는 후기가 많고, 케이스 인터뷰 버릇처럼 묻지 않은 시장 규모부터 추정하면 감점된다는 조언도 있어요. 기술 라운드는 SQL과 비슷한 가상의 질의 언어를 즉석에서 익히는 형식이라는 후기도 있어서, SQL 기본기가 도움이 돼요.
 
 면접 후기 출처: [Exponent](https://www.tryexponent.com/guides/palantir-deployment-strategist-interview) · [Prepfully](https://prepfully.com/interview-guides/palantir-deployment-strategist) (코칭 사이트 정리라 공식 정보는 아니에요). 비개발자가 이 기술을 익히는 데 걸리는 기간에 대한 믿을 만한 통계는 찾지 못했어요. 90일은 이 백과사전의 제안이에요.
 
@@ -799,7 +804,7 @@ Databricks는 시범 제품(MVP) 정의와 엔지니어용 PRD 작성을 요구�
 
 **▶ 쉽게 말하면:**
 
-12년차 전략 컨설턴트에게 FDE의 문은 '엔지니어' 쪽보다 '전략가' 쪽으로 열려 있어요. 가장 잘 맞는 곳은 AI 에이전트 PM이나 배포 전략가이고, 구매 AI 회사라면 구매 경력까지 무기가 돼요. 석 달 동안 SQL·Python 기초와 작은 구매 에이전트 데모를 만들어 두면, "말로 설명하는 컨설턴트"에서 "만들어 보여주는 전략가"로 바뀌어 보일 수 있어요.
+12년차 전략 컨설턴트에게 FDE의 문은 '엔지니어' 쪽보다 '전략가' 쪽으로 열려 있어요. 가장 잘 맞는 곳은 AI 에이전트 PM, 배포 전략가, AI 도입 매니저예요. 기업 고객에게 장비 투자를 설득해 본 경험은 "AI에 돈을 쓸 가치"를 증명하는 힘이 돼요. SQL은 이미 있으니, 석 달 동안 Python 기초와 작은 투자 검토 에이전트 데모를 만들어 두면 "말로 설명하는 컨설턴트"에서 "만들어 보여주는 전략가"로 바뀌어 보일 수 있어요.
 
 부록
 
